@@ -1,0 +1,84 @@
+Yubi – AI Engineer Intern Interview Experience
+-Dhanyashree(23pw05)
+
+1. Recruitment Overview
+The recruitment process for the AI Engineer Intern role at Yubi consisted of 3 interview rounds:
+1. Technical Round 1
+2. Technical Round 2
+3. HR Round
+
+There was no strict eligibility criteria officially mentioned, but interview batches were grouped based on CGPA initially.
+
+The process focused heavily on:
+- Machine Learning & Deep Learning projects
+- Resume-based technical discussions
+- Understanding behind technical decisions
+- Python & SQL fundamentals
+
+Round 1 – Technical Deep Dive (Approx. 20 Minutes)
+The first round was completely technical and heavily project-oriented. The interviewer mainly focused on the ML/DL projects mentioned in the resume and continuously drilled deeper based on every explanation given.
+
+Project 1 – RAG-Based System
+The interviewer asked for a complete explanation of the RAG pipeline:
+- Data collection, Scraping, Chunking, Embedding generation
+- Vector database usage, Retrieval flow, LLM response generation
+- Optimization techniques used
+
+Questions Asked:
+- Explain your RAG pipeline end-to-end.
+- How did you optimize the pipeline?
+- Which chunking strategy did you use?
+- What are the other chunking methods available?
+- Why did you choose this chunking method?
+- How did you ensure important context/data was not lost during chunking?
+- Why did you choose Gemini over other LLMs?
+- Which other models did you experiment with?
+- Why was Gemini performing better for your use case?
+- Why didn't you use Ollama/local models?
+- How was your scraping automated?
+- How did the cron job/scheduler work?
+
+Project 2 – Algorithmic Trading (Financial ML Project)
+Questions Asked:
+- Difference between XGBoost and Gradient Boosting
+- Difference between Bagging and Boosting
+- Difference between L1 and L2 Regularization
+- Explain Bias and Variance
+- How does Random Forest work?
+- Why use Random Forest over Decision Tree?
+
+DBMS Questions:
+- Why is there a need for keys?
+- How do keys optimize searching/retrieval of rows?
+
+OS Questions:
+- Explain memory management
+
+Python Questions:
+- What is a generator?
+- Difference between list and tuple
+- How to add/remove elements from a list
+- Difference between append() and add()
+
+Round 2 – Advanced Technical Round (Approx. 10-15 Minutes)
+More conversational but still technical. Began with self-introduction.
+- Which dataset did you use and why?
+- How did you perform feature engineering?
+- Which financial ratios/features were used?
+- Why did you choose those ratios?
+- SQL: If there are two tables with the same schema, how would you merge them?
+- Coding: Write factorial code with edge case handling
+
+HR Round
+- Tell me about your family background
+- Difference between Machine Learning and Deep Learning
+- How do you keep yourself updated in this field?
+- Are you familiar with Agentic AI tools for code writing/review?
+- If a project normally requires 10 days but your professor gives only 5 days, what would you do?
+- What is the current global scenario and how is it affecting the tech industry?
+- Are you ready to relocate to Chennai?
+
+Key Takeaways:
+- Projects are the most important part - be prepared to explain every technical decision
+- Be strong in ML fundamentals (Bias/Variance, Ensemble Learning, Regularization)
+- Financial domain knowledge is a plus since Yubi is a fintech company

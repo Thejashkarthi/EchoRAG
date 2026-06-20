@@ -1,0 +1,72 @@
+[
+  {
+    "question": "What was the TCS interview process for Software Engineer?",
+    "ground_truth": "TCS Software Engineer interview has 3 rounds: Online Test (Aptitude + Coding), Technical Interview, and HR Interview. The online test has 90 questions covering aptitude, verbal, and one easy coding problem. The technical round focuses on data structures, DBMS normalization, and OOPs concepts. The HR round covers behavioral questions about relocation and career goals. The package offered is 3.36 LPA for the Ninja track.",
+    "contexts": [
+      "TCS conducted a 3-round process. The online test had 90 questions covering aptitude, verbal, and one coding problem (easy level). The technical round focused heavily on data structures."
+    ]
+  },
+  {
+    "question": "How many interview rounds does Infosys have for Systems Engineer?",
+    "ground_truth": "Infosys Systems Engineer hiring has 3 rounds: Online Assessment, Technical Interview, and HR Interview. The online assessment has 3 sections: aptitude (20 questions, 25 min), verbal (20 questions, 20 min), and coding (2 easy problems, 45 min). The technical interview lasts about 40 minutes.",
+    "contexts": [
+      "Infosys campus hiring was smooth and well-organized. The online assessment had 3 sections: aptitude (20 questions, 25 min), verbal ability (20 questions, 20 min), and coding (2 questions, 45 min)."
+    ]
+  },
+  {
+    "question": "What coding questions does Amazon ask in SDE-1 interviews?",
+    "ground_truth": "Amazon SDE-1 interviews include problems like merging k sorted linked lists, finding all subsets of a set, implementing LRU cache, and system design problems like designing a file storage service like Dropbox. The online assessment has 2 medium-hard coding problems and a work simulation section.",
+    "contexts": [
+      "Amazon's SDE-1 process is rigorous. Online assessment had 2 medium-hard coding problems and a work simulation section. Phone screen had a medium Leetcode problem. Virtual onsite had 4 rounds: 2 coding (graph traversal, dynamic programming), 1 system design, and 1 behavioral."
+    ]
+  },
+  {
+    "question": "What package does Zoho offer and what is their interview process?",
+    "ground_truth": "Zoho offers 6 LPA for the Member Technical Staff role. Their process has 6 stages: General Aptitude Test, Core Java/C++ Test, Advanced Programming Test, Technical Interview 1, Technical Interview 2, and HR. Technical interviews go very deep into programming fundamentals like implementing HashMap from scratch.",
+    "contexts": [
+      "Zoho's hiring process is legendary for being thorough — 6 stages over multiple days. Package: 6 LPA but with great job security and work-life balance."
+    ]
+  },
+  {
+    "question": "What is the machine coding round in Flipkart interviews?",
+    "ground_truth": "Flipkart has a unique Machine Coding Round where candidates get 2 hours to write production-quality OOP code for a system like a parking lot, including proper class design, design patterns, and unit tests. This is the key differentiator from other companies and filters out many candidates.",
+    "contexts": [
+      "Flipkart's unique differentiator is the machine coding round — 2 hours to write production-quality OOP code for a parking lot system including proper class design, design patterns, and unit tests."
+    ]
+  },
+  {
+    "question": "What technical topics does Cognizant ask about for GenC Elevate?",
+    "ground_truth": "Cognizant GenC Elevate interviews cover advanced topics including binary trees, inorder traversal, CAP theorem, basic chat application design, ACID properties in databases, and debugging production issues. The coding round has 3 problems including one DP and one graph problem. The package is 8 LPA.",
+    "contexts": [
+      "GenC Elevate is the premium track at Cognizant for top performers. Technical interview went deep into system design — CAP theorem, distributed systems basics, database ACID properties. Package: 8 LPA."
+    ]
+  },
+  {
+    "question": "How does Wipro's Data Analyst hiring work?",
+    "ground_truth": "Wipro's Data Analyst hiring has 4 rounds: Online Assessment, Case Study Round, Technical Interview, and HR. The unique Case Study Round gives candidates 45 minutes to analyze sample data in Excel and present insights. The technical interview covers statistics, SQL, and visualization tools like Power BI or Tableau. Package is 4.5 LPA.",
+    "contexts": [
+      "Wipro's Data Analyst hiring had an interesting case study round where we were given a business problem and 45 minutes to analyze sample data in Excel and present insights."
+    ]
+  },
+  {
+    "question": "What does Google ask in SWE L3 interviews?",
+    "ground_truth": "Google SWE L3 interviews include 5 virtual onsite rounds: 3 coding (medium-hard like longest substring without repeating characters, minimum meeting rooms), 1 system design (distributed key-value store covering consistent hashing, replication, CAP theorem), and 1 Googleyness behavioral round. Phone screens cover medium-hard problems. The package is 30+ LPA.",
+    "contexts": [
+      "Google's process is entirely focused on problem-solving and system design. Virtual onsite was 5 rounds: 3 coding (medium-hard Leetcode), 1 system design (distributed KV store), and 1 Googleyness."
+    ]
+  },
+  {
+    "question": "What is the Capgemini GAME assessment?",
+    "ground_truth": "The Capgemini GAME (Gamified Assessment for Modern Employees) is a unique gamified assessment that includes cognitive, behavioral, and coding sections. The pseudo code test requires reading pseudocode and predicting output. It is unique to Capgemini and candidates should practice specifically on their sample portal.",
+    "contexts": [
+      "Capgemini uses a gamified assessment called GAME (Gamified Assessment for Modern Employees) which includes cognitive, behavioral, and coding sections. The pseudo code test was tricky — you read pseudocode and predict the output."
+    ]
+  },
+  {
+    "question": "What does Microsoft value in SDE-1 candidates?",
+    "ground_truth": "Microsoft values code quality and curiosity in SDE-1 candidates. They want readable, well-commented, properly structured code. They also value asking good questions about problems. Interviews cover medium-hard coding, system design (like parking lot), and conceptual questions like what happens when you type a URL in a browser. Package is 19 LPA plus ESPP.",
+    "contexts": [
+      "Microsoft is big on code quality — they want readable, well-commented, properly structured code. They also value curiosity — ask good questions about the problem. Package: 19 LPA + ESPP."
+    ]
+  }
+]

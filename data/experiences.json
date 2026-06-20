@@ -1,0 +1,914 @@
+[
+  {
+    "company": "TCS",
+    "role": "Software Engineer",
+    "year": 2024,
+    "rounds": [
+      "Online Test (Aptitude + Coding)",
+      "Technical Interview",
+      "HR Interview"
+    ],
+    "questions_asked": [
+      "Explain OOPs concepts with real-world examples",
+      "Write a program to reverse a linked list",
+      "What is the difference between TCP and UDP?",
+      "Explain normalization in databases",
+      "What is your greatest strength?"
+    ],
+    "experience": "TCS conducted a 3-round process. The online test had 90 questions covering aptitude, verbal, and one coding problem (easy level). The technical round focused heavily on data structures — I was asked to write a linked list reversal on paper and explain the time complexity. The interviewer also asked about DBMS normalization forms (1NF, 2NF, 3NF) and OOPS pillars with real examples. The HR round was friendly; they asked about relocation, team work scenarios, and my 5-year plan. The entire process took about 2 weeks from test to offer letter. Salary offered was 3.36 LPA for the Ninja track. Preparation tip: focus on aptitude (TCS-specific), basic DSA, and be very clear on DBMS and OS fundamentals."
+  },
+  {
+    "company": "TCS",
+    "role": "Data Engineer",
+    "year": 2024,
+    "rounds": [
+      "TCS NQT",
+      "Technical Round 1",
+      "Technical Round 2",
+      "HR"
+    ],
+    "questions_asked": [
+      "What is a data pipeline and how do you build one?",
+      "Difference between OLAP and OLTP",
+      "Explain ETL process",
+      "Write a SQL query to find the second highest salary",
+      "Have you worked with any big data tools?"
+    ],
+    "experience": "Applied for TCS Digital (Data Engineer role) and the process started with TCS NQT. The test was harder than expected — advanced coding section had two medium-level problems. First technical round was focused on SQL: window functions, CTEs, and a complex join query. Second technical round dived into data engineering concepts — ETL, data warehousing, Spark basics. They asked about my college project involving data analysis and I had to explain the architecture. HR was standard. Offer was 7 LPA for the Digital band. Key tip: practice advanced SQL and be ready to explain your projects end-to-end."
+  },
+  {
+    "company": "Infosys",
+    "role": "Systems Engineer",
+    "year": 2024,
+    "rounds": [
+      "Online Assessment",
+      "Technical Interview",
+      "HR Interview"
+    ],
+    "questions_asked": [
+      "Difference between process and thread",
+      "Explain the SDLC model you prefer and why",
+      "Write pseudocode for binary search",
+      "What is REST API?",
+      "Tell me about yourself"
+    ],
+    "experience": "Infosys campus hiring was smooth and well-organized. The online assessment had 3 sections: aptitude (20 questions, 25 min), verbal ability (20 questions, 20 min), and coding (2 questions, 45 min). Both coding questions were easy — array reversal and string palindrome check. Technical interview lasted about 40 minutes. The interviewer was interested in my final year project and asked me to explain it like I was presenting to a non-technical manager. Then moved to core CS: OS concepts (process vs thread, deadlock), networking basics, and REST APIs. HR was very relaxed — standard behavioral questions. Got the offer within 10 days. Package: 3.6 LPA. Advice: prepare your project very well and practice explaining it simply."
+  },
+  {
+    "company": "Infosys",
+    "role": "Specialist Programmer",
+    "year": 2023,
+    "rounds": [
+      "HackerRank Test",
+      "Technical Interview Round 1",
+      "Technical Interview Round 2",
+      "Managerial Round",
+      "HR"
+    ],
+    "questions_asked": [
+      "Design a URL shortener",
+      "What are microservices? How do they differ from monoliths?",
+      "Implement LRU cache",
+      "Write a SQL query using window functions",
+      "How do you handle conflicts in a team?"
+    ],
+    "experience": "The Specialist Programmer track at Infosys is noticeably harder than SE. HackerRank test had 3 coding problems — easy, medium, and hard. I solved 2 fully. The first technical round was purely problem-solving: LRU cache implementation and then a system design discussion on URL shortener. Second technical round focused on system design depth — microservices patterns, API gateway, database sharding. Managerial round tested soft skills and project leadership experience. HR asked about expected compensation and career goals. Offered 6.25 LPA. Package is lower than peers in product companies but the learning opportunities are good. Advice: system design is crucial for SP track — read Grokking the System Design Interview."
+  },
+  {
+    "company": "Wipro",
+    "role": "Project Engineer",
+    "year": 2024,
+    "rounds": [
+      "NLTH Online Test",
+      "Technical Interview",
+      "HR Interview"
+    ],
+    "questions_asked": [
+      "What is polymorphism? Give an example in Java",
+      "Explain the OSI model",
+      "What is a foreign key?",
+      "Write a program to check if a number is prime",
+      "Where do you see yourself in 3 years?"
+    ],
+    "experience": "Wipro NLTH (National Level Talent Hunt) test was straightforward — logical reasoning, verbal, and one easy coding problem. Scored around 70% and cleared easily. The technical interview was about 30 minutes long. Asked about Java OOPs, basic networking (OSI model layers), and database concepts. The interviewer asked me to write the prime number check on paper and explain its complexity. Very few trick questions — it was more of a conversation than interrogation. HR round was standard. Got the offer in 7 days. Package: 3.5 LPA. Tip: Wipro values attitude over skills at the fresher level, so be confident and enthusiastic during interviews."
+  },
+  {
+    "company": "Wipro",
+    "role": "Data Analyst",
+    "year": 2023,
+    "rounds": [
+      "Online Assessment",
+      "Case Study Round",
+      "Technical Interview",
+      "HR"
+    ],
+    "questions_asked": [
+      "Explain the difference between mean, median, and mode",
+      "How would you handle missing data in a dataset?",
+      "Write a SQL query to find duplicate records",
+      "Have you used Power BI or Tableau?",
+      "Explain a data analysis project you have done"
+    ],
+    "experience": "Wipro's Data Analyst hiring had an interesting case study round where we were given a business problem and 45 minutes to analyze sample data in Excel and present insights. The technical interview focused on statistics, SQL, and my knowledge of visualization tools. I explained my capstone project where I analyzed e-commerce sales data using Python pandas and Matplotlib. The interviewer appreciated that I had published my findings on GitHub. HR was friendly and focused on cultural fit. Package: 4.5 LPA. Advice: have a strong portfolio project with real data and be able to explain your methodology and insights clearly."
+  },
+  {
+    "company": "Cognizant",
+    "role": "Programmer Analyst Trainee",
+    "year": 2024,
+    "rounds": [
+      "COGNITECT Assessment",
+      "Technical Round",
+      "HR Round"
+    ],
+    "questions_asked": [
+      "What is inheritance and why is it useful?",
+      "Explain how HTTP works",
+      "What is a stack? When would you use it?",
+      "Write a function to find duplicates in an array",
+      "Describe a time you worked in a team to solve a problem"
+    ],
+    "experience": "Cognizant's campus process was large-scale with hundreds of students. The online assessment covered aptitude, verbal, and coding (2 problems — both easy). Technical interview was 45 minutes and the interviewer was very encouraging. Questions covered OOPs, basic data structures, and networking. The duplicate-in-array question led to a good discussion about hash maps vs sorting approaches. HR round involved a group discussion on AI in healthcare followed by individual HR questions. Offer came in 2 weeks. Package: 4 LPA. Cognizant also offers GenC Pro and GenC Elevate tracks with higher packages for better performers."
+  },
+  {
+    "company": "Cognizant",
+    "role": "GenC Elevate",
+    "year": 2024,
+    "rounds": [
+      "Online Test",
+      "Coding Round",
+      "Technical Interview",
+      "Managerial Interview",
+      "HR"
+    ],
+    "questions_asked": [
+      "Implement a binary tree and perform inorder traversal",
+      "What is the CAP theorem?",
+      "Design a basic chat application",
+      "Explain ACID properties in databases",
+      "How would you debug a production issue?"
+    ],
+    "experience": "GenC Elevate is the premium track at Cognizant for top performers. The coding round had 3 problems — one easy, one medium (dynamic programming), one hard (graph). I managed easy and medium fully. Technical interview went deep into system design — CAP theorem, distributed systems basics, database ACID properties. The managerial round was a behavioral interview with situational questions. They wanted to know how I handled failure and criticism. Very professional process overall. Offer: 8 LPA. This track puts you on a fast track to senior roles. Advice: strong DSA + basic system design is mandatory."
+  },
+  {
+    "company": "Accenture",
+    "role": "Associate Software Engineer",
+    "year": 2024,
+    "rounds": [
+      "Online Communication Test",
+      "Coding Test",
+      "Technical Interview",
+      "HR Interview"
+    ],
+    "questions_asked": [
+      "What are the four pillars of OOPs?",
+      "Explain the difference between == and .equals() in Java",
+      "What is an index in a database?",
+      "Write a program to find the factorial of a number using recursion",
+      "Why do you want to join Accenture?"
+    ],
+    "experience": "Accenture's process was unique — they have a communication assessment at the start where you speak into a system and it rates your English communication. Then the coding test had 2 easy problems. Technical interview was the standard CS fundamentals round — OOPs, basic algorithms, and DBMS. The interviewer was impressed when I mentioned I had deployed a Flask web app to Heroku. HR was very conversational and asked about my hobbies and goals. Package: 4.5 LPA. Very friendly culture. Tip: communication skills matter a lot at Accenture — practice speaking clearly and confidently."
+  },
+  {
+    "company": "Accenture",
+    "role": "Advanced Application Engineering",
+    "year": 2023,
+    "rounds": [
+      "Technical Assessment",
+      "Panel Interview",
+      "HR"
+    ],
+    "questions_asked": [
+      "Explain React component lifecycle",
+      "What is Docker and how does containerization work?",
+      "Write a REST API endpoint in any language",
+      "What is CI/CD? Have you used any pipeline tools?",
+      "Tell me about a challenging project"
+    ],
+    "experience": "The AAE role at Accenture is for experienced freshers or those with strong technical skills. The assessment was more advanced — JavaScript/Python coding, web development concepts, and cloud basics. Panel interview had 2 interviewers — one technical, one from HR background. Technical interviewer asked about React lifecycle, REST principles, Docker containers, and CI/CD pipelines. I had worked with GitHub Actions so that impressed them. Second interviewer asked behavioral questions. Package: 6.5 LPA. This role lets you work with modern tech stack early in your career."
+  },
+  {
+    "company": "HCL Technologies",
+    "role": "Graduate Engineer Trainee",
+    "year": 2024,
+    "rounds": [
+      "Aptitude Test",
+      "Group Discussion",
+      "Technical Interview",
+      "HR"
+    ],
+    "questions_asked": [
+      "What is the difference between abstract class and interface?",
+      "Explain garbage collection in Java",
+      "What are the different types of SQL joins?",
+      "Write a query to find employees earning more than average salary",
+      "How do you stay updated with new technologies?"
+    ],
+    "experience": "HCL Technologies campus drive was at our college and had about 200 students. Aptitude test was moderate — included data interpretation which many students found tricky. Group discussion topic was 'Is AI a threat to software jobs?' — I took a balanced view and spoke twice. Technical interview covered Java fundamentals thoroughly — abstract vs interface, garbage collection, and exception handling. DBMS questions on joins and subqueries. The interviewer appreciated that I had done an online certification in cloud computing. HR was brief and positive. Package: 3.8 LPA. HCL has good training programs for freshers."
+  },
+  {
+    "company": "Capgemini",
+    "role": "Analyst",
+    "year": 2024,
+    "rounds": [
+      "GAME Assessment",
+      "Pseudo Code Test",
+      "Technical Interview",
+      "HR"
+    ],
+    "questions_asked": [
+      "What is a closure in JavaScript?",
+      "Explain the concept of virtual memory",
+      "What is a deadlock? How do you prevent it?",
+      "Write SQL to get top 3 salaries department-wise",
+      "What motivates you to work?"
+    ],
+    "experience": "Capgemini uses a gamified assessment called GAME (Gamified Assessment for Modern Employees) which includes cognitive, behavioral, and coding sections. The pseudo code test was tricky — you read pseudocode and predict the output. Technical interview focused on OS (virtual memory, deadlock, scheduling algorithms), JavaScript concepts (closures, promises), and advanced SQL. The interviewer asked me to write the top-N-per-group SQL query which I had prepared. HR was standard behavioral questions. Package: 4.8 LPA. The GAME assessment is unique so practice it specifically on their sample portal."
+  },
+  {
+    "company": "Tech Mahindra",
+    "role": "Software Engineer",
+    "year": 2024,
+    "rounds": [
+      "Online Test",
+      "Technical Interview",
+      "HR"
+    ],
+    "questions_asked": [
+      "What is multithreading?",
+      "Explain the MVC architecture",
+      "What is normalization? Explain 1NF and 2NF",
+      "Write a program to sort an array using bubble sort",
+      "Are you open to working in any technology domain?"
+    ],
+    "experience": "Tech Mahindra campus process was one of the fastest I experienced. Online test covered aptitude and one easy coding problem. Technical interview was 35 minutes — the interviewer was practical and asked about real-world application of concepts. MVC architecture question came up because I had a web project. Multithreading discussion was basic — I was asked about synchronization and race conditions. The interviewer then showed me a buggy code snippet and asked me to identify the bug (it was an off-by-one error in a loop). HR asked about relocation and night shifts — I said yes to both. Got offer within 5 days. Package: 3.25 LPA."
+  },
+  {
+    "company": "L&T Technology Services",
+    "role": "Engineer Trainee",
+    "year": 2023,
+    "rounds": [
+      "Aptitude + Technical Test",
+      "Technical Interview",
+      "Managerial Round",
+      "HR"
+    ],
+    "questions_asked": [
+      "Explain embedded systems vs general purpose computing",
+      "What is RTOS?",
+      "How does memory management work in C?",
+      "What is a pointer? Explain pointer arithmetic",
+      "Have you worked with any hardware projects?"
+    ],
+    "experience": "L&T Technology Services focuses heavily on embedded systems and engineering services. The test had a specific electronics/embedded section in addition to aptitude and coding. Technical interview went deep into C programming, memory management, pointers, and hardware interfacing. Since I had done an Arduino project in college, I could explain interrupt handling and real-time constraints. The managerial round was a practical discussion about a hypothetical engineering problem — more of a conversation. HR round was professional and focused on long-term career goals. Package: 5 LPA. Excellent company for ECE students and those interested in embedded/IoT."
+  },
+  {
+    "company": "Deloitte",
+    "role": "Analyst",
+    "year": 2024,
+    "rounds": [
+      "Online Test",
+      "Case Interview",
+      "Technical Interview",
+      "HR"
+    ],
+    "questions_asked": [
+      "Walk me through a case study analysis",
+      "What are cloud computing service models?",
+      "Explain Agile methodology",
+      "How would you analyze business process inefficiencies?",
+      "Where do you want to be in 5 years?"
+    ],
+    "experience": "Deloitte's hiring process is more consulting-focused than pure tech. The online test included quantitative reasoning, verbal ability, and a situational judgement test. The case interview was challenging — given a client's business problem (retail store losing customers) and asked to structure my analysis and recommendations in 20 minutes. Technical interview covered cloud concepts, Agile/Scrum methodology, and data analytics basics. I discussed my business analytics course project which impressed the panel. HR was polished and professional. Package: 6.5 LPA. Deloitte values structured thinking and communication more than pure coding."
+  },
+  {
+    "company": "IBM",
+    "role": "Application Developer",
+    "year": 2024,
+    "rounds": [
+      "Cognitive Assessment",
+      "Technical Round 1",
+      "Technical Round 2",
+      "HR"
+    ],
+    "questions_asked": [
+      "What is the difference between public, private, and protected access modifiers?",
+      "Explain the concept of APIs and how they work",
+      "What is Agile? Have you worked in an Agile team?",
+      "Write code to reverse a string without using built-in functions",
+      "How do you handle tight deadlines?"
+    ],
+    "experience": "IBM's cognitive assessment tests problem-solving, pattern recognition, and logical reasoning — it is adaptive, so harder questions come as you answer correctly. Technical Round 1 focused on Java and Python basics, OOPs concepts, and API development. Technical Round 2 went into project discussion, Agile methodology, and cloud basics (IBM uses a lot of hybrid cloud). I had some exposure to REST API development which helped significantly. The interviewers were senior IBM employees who shared insights about IBM's culture and projects. HR was thorough — they asked situational questions based on IBM values. Package: 5 LPA. Great company for learning cloud and AI technologies."
+  },
+  {
+    "company": "Amazon",
+    "role": "SDE-1",
+    "year": 2024,
+    "rounds": [
+      "Online Assessment",
+      "Phone Screen",
+      "Virtual Onsite (4 rounds)"
+    ],
+    "questions_asked": [
+      "Merge k sorted linked lists",
+      "Find all subsets of a set",
+      "Implement a least recently used cache",
+      "Design a file storage service like Dropbox",
+      "Tell me about a time you disagreed with your manager"
+    ],
+    "experience": "Amazon's SDE-1 process is rigorous. Online assessment had 2 medium-hard coding problems and a work simulation section. Phone screen had a medium Leetcode problem — I solved two-sum with an optimal hashmap approach. Virtual onsite had 4 rounds: 2 coding (graph traversal, dynamic programming), 1 system design (file storage like Dropbox — covered partitioning, CDN, metadata DB), and 1 behavioral (Amazon Leadership Principles focused). Every round had behavioral component — they always ask about past experiences mapped to LP. Package: 22 LPA + stock + bonus (estimated). Preparation took 4 months: Leetcode 200+ problems, system design resources, LP stories. Start preparation at least 6 months early."
+  },
+  {
+    "company": "Microsoft",
+    "role": "SDE-1",
+    "year": 2023,
+    "rounds": [
+      "Online Assessment",
+      "Technical Screen",
+      "Onsite (4 rounds)"
+    ],
+    "questions_asked": [
+      "Design a parking lot system",
+      "Find the median of two sorted arrays",
+      "Serialize and deserialize a binary tree",
+      "What happens when you type a URL in a browser?",
+      "Tell me about a project you are most proud of"
+    ],
+    "experience": "Microsoft campus recruitment at our college was for MSFP (Microsoft Full-time Program). Online assessment had 2 coding problems and a technical MCQ section. Technical screen was 1 hour with a Microsoft engineer — we solved a tree problem and discussed the URL-in-browser question deeply (DNS, HTTP, TCP/IP, rendering). Onsite had 4 rounds: 3 coding (medium-hard), 1 design (parking lot with clean code focus). Microsoft is big on code quality — they want readable, well-commented, properly structured code. They also value curiosity — ask good questions about the problem. Package: 19 LPA + ESPP. Advice: practice design patterns and write clean code always."
+  },
+  {
+    "company": "Google",
+    "role": "SWE L3",
+    "year": 2024,
+    "rounds": [
+      "Phone Screen (2)",
+      "Virtual Onsite (5 rounds)"
+    ],
+    "questions_asked": [
+      "Design Google's search autocomplete feature",
+      "Find the longest substring without repeating characters",
+      "Minimum number of meeting rooms required",
+      "Design a distributed key-value store",
+      "Design a rate limiter"
+    ],
+    "experience": "Google's process is entirely focused on problem-solving and system design. No HR gatekeeping, no personality tests — just coding and design. Phone screens had medium-hard problems: string manipulation and interval scheduling. Virtual onsite was 5 rounds (45 min each): 3 coding (medium-hard Leetcode), 1 system design (distributed KV store — covered consistent hashing, replication, CAP theorem), 1 Googleyness (behavioral + past projects). I had to solve autocomplete design which required discussing trie data structure, caching, and scalability. Feedback loop takes 4-6 weeks. Package: 30+ LPA. Total prep time: 6 months intensive — 300+ Leetcode, two system design books. The bar is very high but extremely rewarding."
+  },
+  {
+    "company": "Flipkart",
+    "role": "SDE-1",
+    "year": 2023,
+    "rounds": [
+      "Machine Coding Round",
+      "Technical Round 1",
+      "Technical Round 2",
+      "Hiring Manager Round"
+    ],
+    "questions_asked": [
+      "Implement a parking lot using OOP principles",
+      "Design a notification system",
+      "Find number of islands in a 2D grid",
+      "How would you design the cart system for an e-commerce app?",
+      "Tell me about your most impactful project"
+    ],
+    "experience": "Flipkart's unique differentiator is the machine coding round — 2 hours to write production-quality OOP code for a parking lot system including proper class design, design patterns, and unit tests. This filters out many candidates. Technical Round 1 was algorithms: graph DFS/BFS (number of islands), dynamic programming. Technical Round 2 was low-level design: notification system with extensible architecture. Hiring Manager round discussed the e-commerce cart design and my projects. Package: 18 LPA. Culture is fast-paced and product-focused. Machine coding preparation is unique to Flipkart/Swiggy/Zomato — prepare specifically using machine coding resources."
+  },
+  {
+    "company": "Zoho",
+    "role": "Member Technical Staff",
+    "year": 2024,
+    "rounds": [
+      "General Aptitude Test",
+      "Core Java/C++ Test",
+      "Advanced Programming Test",
+      "Technical Interview 1",
+      "Technical Interview 2",
+      "HR"
+    ],
+    "questions_asked": [
+      "Implement your own HashMap in Java",
+      "Write a regex to validate email addresses",
+      "What is the difference between HashMap and TreeMap?",
+      "Explain garbage collection algorithms in Java",
+      "Design a simple database management system"
+    ],
+    "experience": "Zoho's hiring process is legendary for being thorough — 6 stages over multiple days. The aptitude test is standard. Core programming test focuses on C/C++/Java fundamentals. Advanced programming test had difficult algorithmic problems. Technical Round 1: implement HashMap from scratch — had to discuss hashing, collision resolution (chaining vs open addressing), load factor. Technical Round 2: DBMS design question and advanced Java. HR round discussed Zoho's product-first culture (no investors, own product, long-term thinking). Package: 6 LPA but with great job security and work-life balance. No VC pressure. Advice: be excellent in at least one programming language — they go very deep."
+  },
+  {
+    "company": "Swiggy",
+    "role": "SDE-1",
+    "year": 2024,
+    "rounds": [
+      "Online Assessment",
+      "Machine Coding Round",
+      "System Design Round",
+      "Technical Interview",
+      "HR"
+    ],
+    "questions_asked": [
+      "Implement a food delivery order management system",
+      "Design Swiggy's real-time order tracking feature",
+      "LRU cache implementation",
+      "How would you handle 1 million concurrent delivery partner updates?",
+      "Describe your most complex technical challenge"
+    ],
+    "experience": "Swiggy's interview focuses heavily on real-world product problems. Machine coding round asked to implement order management system with OOP — needed to handle order lifecycle, state machines, and rider assignment. System design round discussed real-time tracking — WebSockets vs polling, Kafka for event streaming, geospatial indexing. Technical interview had LRU cache and discussed scalability patterns. The team is incredibly talented and the culture values ownership. Package: 20 LPA. Swiggy's engineering blog is excellent prep material — it tells you exactly how they solve real problems. Read it before your interview."
+  },
+  {
+    "company": "Infosys",
+    "role": "Digital Specialist Engineer",
+    "year": 2024,
+    "rounds": [
+      "InfyTQ Certification",
+      "Online Assessment",
+      "Technical Interview",
+      "HR"
+    ],
+    "questions_asked": [
+      "What are Python decorators?",
+      "Explain the concept of RESTful API design",
+      "What is Kubernetes? How is it different from Docker?",
+      "Write a Python script to parse JSON and filter data",
+      "Why do you want to work in the Digital team?"
+    ],
+    "experience": "Infosys DSE track requires clearing the InfyTQ platform certification first — this covers programming fundamentals, data structures, and web technologies. Getting certified directly opens you to DSE interviews. Technical interview focused on modern tech stack: Python advanced concepts (decorators, generators, context managers), REST API design principles, containerization with Docker and Kubernetes basics. The interviewer asked me to write a Python script on the spot to parse JSON and filter records — I used list comprehension and lambda. HR discussed Infosys's digital initiatives and asked about my learning agility. Package: 9.5 LPA. InfyTQ certification is the key differentiator for this track."
+  },
+  {
+    "company": "Mindtree",
+    "role": "Engineer Trainee",
+    "year": 2023,
+    "rounds": [
+      "Aptitude Test",
+      "Technical Interview",
+      "HR Interview"
+    ],
+    "questions_asked": [
+      "What is the difference between ArrayList and LinkedList in Java?",
+      "Explain what happens during compilation",
+      "What is a semaphore?",
+      "Write code to find the GCD of two numbers",
+      "Tell me about a time you showed leadership"
+    ],
+    "experience": "Mindtree (now LTIMindtree) campus process was quick and straightforward. Aptitude test was easier compared to TCS or Infosys. Technical interview covered Java collections, OS concepts, and a coding problem (GCD using Euclidean algorithm). The interviewer seemed genuinely interested in my background and spent time understanding my projects. HR was positive and focused on values — they talked about Mindtree's culture of caring and collaboration. Package: 3.6 LPA. Good company for freshers, especially those interested in digital transformation projects."
+  },
+  {
+    "company": "Persistent Systems",
+    "role": "Software Engineer",
+    "year": 2024,
+    "rounds": [
+      "Online Test",
+      "Technical Round 1",
+      "Technical Round 2",
+      "HR"
+    ],
+    "questions_asked": [
+      "Explain SOLID principles",
+      "What is dependency injection?",
+      "Design a basic ATM system",
+      "What is JWT token and how does authentication work?",
+      "Where do you see Persistent Systems in 5 years?"
+    ],
+    "experience": "Persistent Systems focuses on product engineering and ISV (Independent Software Vendor) partnerships. Their interview process is more technically oriented than typical service companies. Online test had aptitude and 2 coding problems (medium difficulty). Technical Round 1 covered OOPs, design patterns (SOLID principles, dependency injection), and Java Spring Boot basics. Technical Round 2 was a mini system design — I designed a basic ATM system with classes for Card, Account, Transaction, and ATM. Security concepts came up — JWT authentication, HTTPS, session management. HR discussed their global client projects and growth opportunities. Package: 6 LPA. Great choice if you want to work on product engineering."
+  },
+  {
+    "company": "TestCorp",
+    "role": "QA Engineer",
+    "year": 2024,
+    "rounds": [
+      "Online Test",
+      "Technical",
+      "HR"
+    ],
+    "questions_asked": [
+      "What is a test plan?",
+      "Explain SDLC"
+    ],
+    "experience": "The interview at TestCorp was very structured. Online test had 30 aptitude questions and 10 technical MCQs about software testing. Technical round focused on test case design and automation concepts. HR was friendly and discussed team culture. Package offered was 5 LPA."
+  },
+  {
+    "company": "TestCorp",
+    "role": "QA Engineer",
+    "year": 2024,
+    "rounds": [
+      "Online Test",
+      "Technical",
+      "HR"
+    ],
+    "questions_asked": [
+      "What is a test plan?",
+      "Explain SDLC"
+    ],
+    "experience": "The interview at TestCorp was very structured. Online test had 30 aptitude questions and 10 technical MCQs about software testing. Technical round focused on test case design and automation concepts. HR was friendly and discussed team culture. Package offered was 5 LPA."
+  },
+  {
+    "company": "TestCorp",
+    "role": "QA Engineer",
+    "year": 2024,
+    "rounds": [
+      "Online Test",
+      "Technical",
+      "HR"
+    ],
+    "questions_asked": [
+      "What is a test plan?",
+      "Explain SDLC"
+    ],
+    "experience": "The interview at TestCorp was very structured. Online test had 30 aptitude questions and 10 technical MCQs about software testing. Technical round focused on test case design and automation concepts. HR was friendly and discussed team culture. Package offered was 5 LPA."
+  },
+  {
+    "company": "TestCorp",
+    "role": "QA Engineer",
+    "year": 2024,
+    "rounds": [
+      "Online Test",
+      "Technical",
+      "HR"
+    ],
+    "questions_asked": [
+      "What is a test plan?",
+      "Explain SDLC"
+    ],
+    "experience": "The interview at TestCorp was very structured. Online test had 30 aptitude questions and 10 technical MCQs about software testing. Technical round focused on test case design and automation concepts. HR was friendly and discussed team culture. Package offered was 5 LPA."
+  },
+  {
+    "company": "Yubi",
+    "role": "AI Engineer Intern",
+    "year": 2024,
+    "rounds": [
+      "Technical Round 1",
+      "Technical Round 2",
+      "HR Round"
+    ],
+    "questions_asked": [
+      "Explain your RAG pipeline end-to-end.",
+      "How did you optimize the pipeline?",
+      "Which chunking strategy did you use?",
+      "What are the other chunking methods available?",
+      "Why did you choose this chunking method?",
+      "How did you ensure important context/data was not lost during chunking?",
+      "Why did you choose Gemini over other LLMs?",
+      "Which other models did you experiment with?",
+      "Why was Gemini performing better for your use case?",
+      "Why didn't you use Ollama/local models?",
+      "How was your scraping automated?",
+      "How did the cron job/scheduler work?",
+      "Difference between XGBoost and Gradient Boosting",
+      "Difference between Bagging and Boosting",
+      "Difference between L1 and L2 Regularization",
+      "Explain Bias and Variance",
+      "How does Random Forest work?",
+      "Why use Random Forest over Decision Tree?",
+      "Why is there a need for keys?",
+      "How do keys optimize searching/retrieval of rows?",
+      "Explain memory management",
+      "What is a generator?",
+      "Difference between list and tuple",
+      "How to add/remove elements from a list",
+      "Difference between append() and add()",
+      "Which dataset did you use and why?",
+      "How did you perform feature engineering?",
+      "Which financial ratios/features were used?",
+      "Why did you choose those ratios?",
+      "If there are two tables with the same schema, how would you merge them?",
+      "Write factorial code with edge case handling",
+      "Tell me about your family background",
+      "Difference between Machine Learning and Deep Learning",
+      "How do you keep yourself updated in this field?",
+      "Are you familiar with Agentic AI tools for code writing/review?",
+      "If a project normally requires 10 days but your professor gives only 5 days, what would you do?",
+      "What is the current global scenario and how is it affecting the tech industry?",
+      "Are you ready to relocate to Chennai?"
+    ],
+    "experience": "The interview process for the AI Engineer Intern role at Yubi consisted of three rounds: Technical Round 1, Technical Round 2, and an HR Round. While no strict eligibility criteria were officially stated, interview batches were initially grouped based on CGPA. The overall process heavily emphasized Machine Learning & Deep Learning projects, resume-based technical discussions, understanding the rationale behind technical decisions, and Python & SQL fundamentals.\n\nTechnical Round 1 (approx. 20 minutes) was a deep dive into projects. The interviewer focused on ML/DL projects from the resume, particularly a RAG-Based System and an Algorithmic Trading project. Questions covered the RAG pipeline end-to-end, optimization, chunking strategies, LLM choices (Gemini vs. others), and automation of scraping. For the financial ML project, questions included differences between XGBoost and Gradient Boosting, Bagging and Boosting, L1 and L2 Regularization, Bias and Variance, and Random Forest mechanics. DBMS questions on keys and optimization, OS questions on memory management, and Python questions on generators, list vs. tuple, and list manipulation were also asked.\n\nTechnical Round 2 (approx. 10-15 minutes) was more conversational but still technical. It started with a self-introduction and then delved into specific project details like dataset choice, feature engineering, financial ratios used, and the reasoning behind those choices. SQL questions involved merging tables with the same schema, and a coding question required writing factorial code with edge case handling.\n\nFinally, the HR Round covered personal background, the difference between ML and DL, methods for staying updated in the field, familiarity with Agentic AI tools, handling project deadlines, the impact of the global scenario on the tech industry, and willingness to relocate to Chennai.\n\nKey takeaways from the experience include the paramount importance of projects – candidates must be prepared to explain every technical decision. Strong fundamentals in Machine Learning concepts like Bias/Variance, Ensemble Learning, and Regularization are crucial. Additionally, financial domain knowledge is a significant advantage, given Yubi's fintech nature."
+  },
+  {
+    "company": "Yubi",
+    "role": "AI Engineer Intern",
+    "year": 2024,
+    "rounds": [
+      "Technical Round 1",
+      "Technical Round 2",
+      "HR Round"
+    ],
+    "questions_asked": [
+      "Explain your RAG pipeline end-to-end.",
+      "How did you optimize the pipeline?",
+      "Which chunking strategy did you use?",
+      "What are the other chunking methods available?",
+      "Why did you choose this chunking method?",
+      "How did you ensure important context/data was not lost during chunking?",
+      "Why did you choose Gemini over other LLMs?",
+      "Which other models did you experiment with?",
+      "Why was Gemini performing better for your use case?",
+      "Why didn’t you use Ollama/local models?",
+      "How was your scraping automated?",
+      "How did the cron job/scheduler work?",
+      "Why did you use Windows for automation instead of other options?",
+      "Difference between XGBoost and Gradient Boosting",
+      "Difference between Bagging and Boosting",
+      "Difference between L1 and L2 Regularization",
+      "Explain Bias and Variance",
+      "How does Random Forest work?",
+      "Why use Random Forest over Decision Tree?",
+      "Why is there a need for keys?",
+      "How do keys optimize searching/retrieval of rows?",
+      "Basic database-related conceptual questions",
+      "Explain memory management",
+      "What is a generator?",
+      "Difference between list and tuple",
+      "How to add/remove elements from a list",
+      "Difference between append() and add()",
+      "How to add a list inside another list",
+      "Which dataset did you use and why?",
+      "How did you perform feature engineering?",
+      "Which financial ratios/features were used?",
+      "Why did you choose those ratios?",
+      "Why did you choose that ML model?",
+      "What data did you scrape?",
+      "Why did you scrape earnings calls, quarterly results, Union Budget information, and RBI communications?",
+      "Why specifically around 20 companies?",
+      "How would this help in stock prediction?",
+      "What are company fundamentals?",
+      "What metrics matter while evaluating a company?",
+      "What is the PE ratio?",
+      "If there are two tables with the same schema, how would you merge them?",
+      "Write factorial code and specifically mentioned handling edge cases (negative values, invalid datatype inputs, proper validation and error handling).",
+      "Tell me about your family background",
+      "Where are you currently residing?",
+      "Difference between Machine Learning and Deep Learning",
+      "How do you keep yourself updated in this field?",
+      "What do you do apart from academics?",
+      "Are you familiar with Agentic AI tools for code writing/review?",
+      "If a project normally requires 10 days but your professor gives only 5 days, what would you do?",
+      "What is the current global scenario and how is it affecting the tech industry?",
+      "Are you ready to relocate to Chennai?",
+      "How will you manage Chennai’s climate and food?"
+    ],
+    "experience": "The interview process for the AI Engineer Intern role at Yubi comprised three rounds: Technical Round 1, Technical Round 2, and an HR Round. While no strict eligibility was mentioned, candidates were initially grouped by CGPA. The process heavily emphasized Machine Learning and Deep Learning projects, resume-based technical discussions, understanding the rationale behind technical decisions, and Python & SQL fundamentals.\n\nTechnical Round 1, approximately 20 minutes, was a deep dive into ML/DL projects like RAG-based systems and Algorithmic Trading. The interviewer meticulously questioned every aspect, from RAG pipeline components (data collection, chunking, embeddings, retrieval, LLM response, optimization) to specific choices (chunking strategy, LLM selection, automation methods). For the Algorithmic Trading project, questions focused on core ML concepts like differences between XGBoost and Gradient Boosting, Bagging and Boosting, L1/L2 Regularization, Bias/Variance, and Random Forest workings. Additionally, questions were asked from DBMS (keys, optimization), OS (memory management), and Python fundamentals (generators, list vs tuple, list operations). Clarity and detailed explanations were paramount due to continuous follow-up questions.\n\nTechnical Round 2, lasting 10-15 minutes, was more conversational but still highly technical. It began with a self-introduction, where expressing interest in financial datasets and ML for finance was appreciated, given Yubi's fintech domain. This round delved deeper into the financial ML project (dataset choice, feature engineering, financial ratios, model selection) and the RAG project, particularly data collection strategies and their relevance to stock prediction, leading to broader finance-related questions (company fundamentals, PE ratio). A basic SQL merge question and a coding task (factorial with edge case handling) were also included.\n\nThe HR Round was conversational, assessing personality, adaptability, and communication skills. Questions covered personal background, relocation readiness for Chennai, handling project deadlines, staying updated in the field, and understanding global tech trends. It aimed to gauge confidence, mindset, and communication abilities.\n\nKey takeaways highlight that projects are the most crucial part, requiring candidates to explain every technical decision, trade-offs, optimization strategies, and real-world applicability. Strong ML fundamentals (Bias vs Variance, Ensemble Learning, Regularization) are essential. Furthermore, possessing financial domain knowledge, including understanding financial ratios and macroeconomic indicators, provided a significant advantage in discussions, especially for a fintech company."
+  },
+  {
+    "company": "Yubi",
+    "role": "AI Engineer Intern",
+    "year": 2024,
+    "rounds": [
+      "Technical Round 1",
+      "Technical Round 2",
+      "HR Round"
+    ],
+    "questions_asked": [
+      "Explain your RAG pipeline end-to-end.",
+      "How did you optimize the pipeline?",
+      "Which chunking strategy did you use?",
+      "What are the other chunking methods available?",
+      "Why did you choose this chunking method?",
+      "How did you ensure important context/data was not lost during chunking?",
+      "Why did you choose Gemini over other LLMs?",
+      "Which other models did you experiment with?",
+      "Why was Gemini performing better for your use case?",
+      "Why didn’t you use Ollama/local models?",
+      "How was your scraping automated?",
+      "How did the cron job/scheduler work?",
+      "Why did you use Windows for automation instead of other options?",
+      "Difference between XGBoost and Gradient Boosting",
+      "Difference between Bagging and Boosting",
+      "Difference between L1 and L2 Regularization",
+      "Explain Bias and Variance",
+      "How does Random Forest work?",
+      "Why use Random Forest over Decision Tree?",
+      "Why is there a need for keys?",
+      "How do keys optimize searching/retrieval of rows?",
+      "Explain memory management",
+      "What is a generator?",
+      "Difference between list and tuple",
+      "How to add/remove elements from a list",
+      "Difference between append() and add()",
+      "How to add a list inside another list",
+      "Which dataset did you use and why?",
+      "How did you perform feature engineering?",
+      "Which financial ratios/features were used?",
+      "Why did you choose those ratios?",
+      "Why did you choose that ML model?",
+      "What data did you scrape?",
+      "Why did you scrape earnings calls, quarterly results, Union Budget information, and RBI communications?",
+      "Why specifically around 20 companies?",
+      "How would this help in stock prediction?",
+      "What are company fundamentals?",
+      "What metrics matter while evaluating a company?",
+      "What is the PE ratio?",
+      "If there are two tables with the same schema, how would you merge them?",
+      "Write factorial code, handling edge cases (negative values, invalid datatype inputs, proper validation and error handling).",
+      "Tell me about your family background",
+      "Where are you currently residing?",
+      "Difference between Machine Learning and Deep Learning",
+      "How do you keep yourself updated in this field?",
+      "What do you do apart from academics?",
+      "Are you familiar with Agentic AI tools for code writing/review?",
+      "If a project normally requires 10 days but your professor gives only 5 days, what would you do?",
+      "What is the current global scenario and how is it affecting the tech industry?",
+      "Are you ready to relocate to Chennai?",
+      "How will you manage Chennai’s climate and food?"
+    ],
+    "experience": "The recruitment process for the AI Engineer Intern role at Yubi involved three interview rounds: Technical Round 1, Technical Round 2, and an HR Round. While no strict eligibility criteria were officially mentioned, interview batches were initially grouped based on CGPA. The process heavily focused on Machine Learning & Deep Learning projects, resume-based technical discussions, understanding the rationale behind technical decisions, and Python & SQL fundamentals.\n\nRound 1, the Technical Deep Dive (approx. 20 minutes), was entirely technical and heavily project-oriented. The interviewer focused on ML/DL projects from the resume, particularly a RAG-based system and an Algorithmic Trading project. For the RAG system, questions covered the complete pipeline explanation, optimization techniques, chunking strategies, LLM choices, and automation methods. For the financial ML project, core ML concepts like the differences between XGBoost and Gradient Boosting, Bagging and Boosting, L1 and L2 Regularization, Bias and Variance, and the workings of Random Forest were discussed. Questions from resume skills in DBMS (need for keys, optimization) and OS (memory management) were also asked, along with Python fundamentals (generators, list vs. tuple, list operations). The interviewer consistently asked follow-up questions, emphasizing clarity in explanations.\n\nRound 2, the Advanced Technical Round (approx. 10-15 minutes), was more conversational yet still technical. It began with a self-introduction, where expressing interest in analyzing financial datasets and building ML models for finance-related applications (relevant to Yubi's fintech domain) was appreciated. This round delved deeper into the Algorithmic Trading project, covering dataset choices, feature engineering, financial ratios used, and ML model selection. Detailed questions about the RAG project's data collection strategy, including scraping specific financial documents and their relevance to stock prediction, led to further finance-related discussions on company fundamentals, key metrics, and the PE ratio. A basic SQL question on merging tables and a coding question (writing factorial code with edge case handling for negative values, invalid data types, and error handling) were also part of this round.\n\n The HR Round was mostly conversational, focusing on personality, adaptability, and communication. Questions included personal background, current residence, differences between ML and DL, methods for staying updated in the field, extracurricular activities, familiarity with Agentic AI tools, handling project deadlines, the global scenario's impact on tech, and readiness to relocate to Chennai, including managing its climate and food. This round primarily assessed confidence, communication, adaptability, and mindset.\n\nKey takeaways emphasize that projects are the most important part; candidates must be prepared to explain every technical decision, trade-offs, optimization strategies, and real-world applicability. Strong ML fundamentals, including concepts like Bias vs. Variance, Ensemble Learning, Bagging vs. Boosting, Regularization, Random Forest, Gradient Boosting/XGBoost, and Feature Engineering, are crucial. Additionally, possessing financial domain knowledge, such as understanding financial ratios, PE ratio, company fundamentals, and macroeconomic indicators, provided a significant advantage in a fintech company like Yubi."
+  },
+  {
+    "company": "Yubi",
+    "role": "AI Engineer Intern",
+    "year": 2024,
+    "rounds": [
+      "Technical Round 1",
+      "Technical Round 2",
+      "HR Round"
+    ],
+    "questions_asked": [
+      "Explain your RAG pipeline end-to-end.",
+      "How did you optimize the pipeline?",
+      "Which chunking strategy did you use?",
+      "What are the other chunking methods available?",
+      "Why did you choose this chunking method?",
+      "How did you ensure important context/data was not lost during chunking?",
+      "Why did you choose Gemini over other LLMs?",
+      "Which other models did you experiment with?",
+      "Why was Gemini performing better for your use case?",
+      "Why didn’t you use Ollama/local models?",
+      "How was your scraping automated?",
+      "How did the cron job/scheduler work?",
+      "Why did you use Windows for automation instead of other options?",
+      "Difference between XGBoost and Gradient Boosting",
+      "Difference between Bagging and Boosting",
+      "Difference between L1 and L2 Regularization",
+      "Explain Bias and Variance",
+      "How does Random Forest work?",
+      "Why use Random Forest over Decision Tree?",
+      "Why is there a need for keys?",
+      "How do keys optimize searching/retrieval of rows?",
+      "Basic database-related conceptual questions",
+      "Explain memory management",
+      "What is a generator?",
+      "Difference between list and tuple",
+      "How to add/remove elements from a list",
+      "Difference between append() and add()",
+      "How to add a list inside another list",
+      "Which dataset did you use and why?",
+      "How did you perform feature engineering?",
+      "Which financial ratios/features were used?",
+      "Why did you choose those ratios?",
+      "Why did you choose that ML model?",
+      "What data did you scrape?",
+      "Why did you scrape earnings calls, quarterly results, Union Budget information, and RBI communications?",
+      "Why specifically around 20 companies?",
+      "How would this help in stock prediction?",
+      "What are company fundamentals?",
+      "What metrics matter while evaluating a company?",
+      "What is the PE ratio?",
+      "If there are two tables with the same schema, how would you merge them?",
+      "Write factorial code, handling edge cases like negative values and invalid datatype inputs.",
+      "Tell me about your family background",
+      "Where are you currently residing?",
+      "Difference between Machine Learning and Deep Learning",
+      "How do you keep yourself updated in this field?",
+      "What do you do apart from academics?",
+      "Are you familiar with Agentic AI tools for code writing/review?",
+      "If a project normally requires 10 days but your professor gives only 5 days, what would you do?",
+      "What is the current global scenario and how is it affecting the tech industry?",
+      "Are you ready to relocate to Chennai?",
+      "How will you manage Chennai’s climate and food?"
+    ],
+    "experience": "The interview process for the AI Engineer Intern role at Yubi consisted of three rounds: Technical Round 1, Technical Round 2, and an HR Round. While no strict eligibility was mentioned, candidates were initially grouped by CGPA. The process heavily emphasized Machine Learning and Deep Learning projects, resume-based technical discussions, understanding the rationale behind technical decisions, and Python & SQL fundamentals.\n\nTechnical Round 1, lasting approximately 20 minutes, was a deep dive into ML/DL projects mentioned on the resume, particularly a RAG-based system and an Algorithmic Trading project. The interviewer continuously drilled deeper into explanations, asking about pipeline optimization, chunking strategies, LLM choices, scraping automation, and follow-up questions on every answer. Additionally, questions were posed on DBMS (keys, optimization), OS (memory management), and Python fundamentals (generators, list vs tuple, list operations). Clarity in explanation was paramount.\n\nTechnical Round 2, about 10-15 minutes, was more conversational yet still technical. It began with a self-introduction, where expressing interest in financial datasets for a fintech company like Yubi was well-received. This round delved deeper into the Algorithmic Trading project (dataset choice, feature engineering, financial ratios, model selection) and the RAG project's data collection strategy (what data, why specific sources/companies, how it aids stock prediction). Finance-related concepts like company fundamentals, metrics, and PE ratio were also discussed. A basic SQL question on merging tables and a coding challenge to write factorial code, handling edge cases (negative values, invalid data types), were also part of this round.\n\nThe HR Round was conversational, assessing personality, adaptability, and communication skills. Questions covered family background, residency, differences between ML/DL, staying updated in the field, extracurriculars, familiarity with Agentic AI tools, handling project deadlines, global tech scenario impact, and readiness to relocate to Chennai, including managing its climate and food. Confidence, communication, adaptability, and mindset were key evaluation points.\n\nKey takeaways highlight that projects are the most crucial part, requiring candidates to explain every technical decision, trade-offs, optimization strategies, and real-world applicability. Strong ML fundamentals, including concepts like Bias vs Variance, Ensemble Learning, Regularization, Random Forest, XGBoost, and Feature Engineering, are essential. For a fintech company, having financial domain knowledge, such as understanding financial ratios, PE ratio, company fundamentals, and macroeconomic indicators, provides a significant advantage during discussions."
+  },
+  {
+    "company": "N/A",
+    "role": "N/A",
+    "year": 2024,
+    "rounds": [],
+    "questions_asked": [],
+    "experience": "This is a dummy text file with more than 50 characters so it passes the length check. This is a dummy text file with more than 50 characters so it passes the length check. This is a dummy text file with more than 50 characters so it passes the length check. This is a dummy text file with more than 50 characters so it passes the length check. This is a dummy text file with more than 50 characters so it passes the length check. This is a dummy text file with more than 50 characters so it passes the length check. This is a dummy text file with more than 50 characters so it passes the length check. This is a dummy text file with more than 50 characters so it passes the length check. This is a dummy text file with more than 50 characters so it passes the length check. This is a dummy text file with more than 50 characters so it passes the length check. This is a dummy text file with more than 50 characters so it passes the length check. This is a dummy text file with more than 50 characters so it passes the length check. This is a dummy text file with more than 50 characters so it passes the length check. This is a dummy text file with more than 50 characters so it passes the length check. This is a dummy text file with more than 50 characters so it passes the length check. This is a dummy text file with more than 50 characters so it passes the length check. This is a dummy text file with more than 50 characters so it passes the length check. This is a dummy text file with more than 50 characters so it passes the length check. This is a dummy text file with more than 50 characters so it passes the length check. This is a dummy text file with more than 50 characters so it passes the length check. This is a dummy text file with more than 50 characters so it passes the length check. This is a dummy text file with more than 50 characters so it passes the length check. This is a dummy text file with more than 50 characters so it passes the length check. This is a dummy text file with more than 50 characters so it passes the length check. This is a dummy text file with more than 50 characters so it passes the length check. This is a dummy text file with more than 50 characters so it passes the length check. This is a dummy text file with more than 50 characters so it passes the length check. This is a dummy text file with more than 50 characters so it passes the length check. This is a dummy text file with more than 50 characters so it passes the length check. This is a dummy text file with more than 50 characters so it passes the length check. This is a dummy text file with more than 50 characters so it passes the length check. This is a dummy text file with more than 50 characters so it passes the length check. This is a dummy text file with more than 50 characters so it passes the length check. This is a dummy text file with more than 50 characters so it passes the length check. This is a dummy text file with more than 50 characters so it passes the length check. This is a dummy text file with more than 50 characters so it passes the length check. This is a dummy text file with more than 50 characters so it passes the length check. This is a dummy text file with more than 50 characters so it passes the length check. This is a dummy text file with more than 50 characters so it passes the length check. This is a dummy text file with more than 50 characters so it passes the length check. This is a dummy text file with more than 50 characters so it passes the length check. This is a dummy text file with more than 50 characters so it passes the length check. This is a dummy text file with more than 50 characters so it passes the length check. This is a dummy text file with more than 50 characters so it passes the length check. This is a dummy text file with more than 50 characters so it passes the length check. This is a dummy text file with more than 50 characters so it passes the length check. This is a dummy text file with more than 50 characters so it passes the length check. This is a dummy text file with more than 50 characters so it passes the length check. This is a dummy text file with more than 50 characters so it passes the length check. This is a dummy text file with more than 50 characters so it passes the length check. This is a dummy text file with more than 50 characters so it passes the length check. This is a dummy text file with more than 50 characters so it passes the length check. This is a dummy text file with more than 50 characters so it passes the length check. This is a dummy text file with more than 50 characters so it passes the length check. This is a dummy text file with more than 50 characters so it passes the length check. This is a dummy text file with more than 50 characters so it passes the length check. This is a dummy text file with more than 50 characters so it passes the length check. This is a dummy text file with more than 50 characters so it passes the length check. This is a dummy text file with more than 50 characters so it passes the length check. This is a dummy text file with more than 50 characters so it passes the length check. This is a dummy text file with more than 50 characters so it passes the length check. This is a dummy text file with more than 50 characters so it passes the length check. This is a dummy text file with more than 50 characters so it passes the length check. This is a dummy text file with more than 50 characters so it passes the length check. This is a dummy text file with more than 50 characters so it passes the length check. This is a dummy text file with more than 50 characters so it passes the length check. This is a dummy text file with more than 50 characters so it passes the length check. This is a dummy text file with more than 50 characters so it passes the length check. This is a dummy text file with more than 50 characters so it passes the length check. This is a dummy text file with more than 50 characters so it passes the length check. This is a dummy text file with more than 50 characters so it passes the length check. This is a dummy text file with more than 50 characters so it passes the length check. This is a dummy text file with more than 50 characters so it passes the length check. This is a dummy text file with more than 50 characters so it passes the length check. This is a dummy text file with more than 50 characters so it passes the length check. This is a dummy text file with more than 50 characters so it passes the length check. This is a dummy text file with more than 50 characters so it passes the length check. This is a dummy text file with more than 50 characters so it passes the length check. This is a dummy text file with more than 50 characters so it passes the length check. This is a dummy text file with more than 50 characters so it passes the length check. This is a dummy text file with more than 50 characters so it passes the length check. This is a dummy text file with more than 50 characters so it passes the length check. This is a dummy text file with more than 50 characters so it passes the length check. This is a dummy text file with more than 50 characters so it passes the length check. This is a dummy text file with more than 50 characters so it passes the length check. This is a dummy text file with more than 50 characters so it passes the length check. This is a dummy text file with more than 50 characters so it passes the length check. This is a dummy text file with more than 50 characters so it passes the length check. This is a dummy text file with more than 50 characters so it passes the length check. This is a dummy text file with more than 50 characters so it passes the length check. This is a dummy text file with more than 50 characters so it passes the length check. This is a dummy text file with more than 50 characters so it passes the length check. This is a dummy text file with more than 50 characters so it passes the length check. This is a dummy text file with more than 50 characters so it passes the length check. This is a dummy text file with more than 50 characters so it passes the length check. This is a dummy text file with more than 50 characters so it passes the length check. This is a dummy text file with more than 50 characters so it passes the length check. This is a dummy text file with more than 50 characters so it passes the length check. This is a dummy text file with more than 50 characters so it passes the length check. This is a dummy text file with more than 50 characters so it passes the length check. This is a dummy text file with more than 50 characters so it passes the length check. Th"
+  },
+  {
+    "company": "Yubi",
+    "role": "AI Engineer Intern",
+    "year": 2024,
+    "rounds": [
+      "Technical Round 1",
+      "Technical Round 2",
+      "HR Round"
+    ],
+    "questions_asked": [
+      "Explain your RAG pipeline end-to-end.",
+      "How did you optimize the pipeline?",
+      "Which chunking strategy did you use?",
+      "What are the other chunking methods available?",
+      "Why did you choose this chunking method?",
+      "How did you ensure important context/data was not lost during chunking?",
+      "Why did you choose Gemini over other LLMs?",
+      "Which other models did you experiment with?",
+      "Why was Gemini performing better for your use case?",
+      "Why didn’t you use Ollama/local models?",
+      "How was your scraping automated?",
+      "How did the cron job/scheduler work?",
+      "Why did you use Windows for automation instead of other options?",
+      "Difference between XGBoost and Gradient Boosting",
+      "Difference between Bagging and Boosting",
+      "Difference between L1 and L2 Regularization",
+      "Explain Bias and Variance",
+      "How does Random Forest work?",
+      "Why use Random Forest over Decision Tree?",
+      "Why is there a need for keys?",
+      "How do keys optimize searching/retrieval of rows?",
+      "Basic database-related conceptual questions",
+      "Explain memory management",
+      "What is a generator?",
+      "Difference between list and tuple",
+      "How to add/remove elements from a list",
+      "Difference between append() and add()",
+      "How to add a list inside another list",
+      "Which dataset did you use and why?",
+      "How did you perform feature engineering?",
+      "Which financial ratios/features were used?",
+      "Why did you choose those ratios?",
+      "Why did you choose that ML model?",
+      "What data did you scrape?",
+      "Why did you scrape earnings calls, quarterly results, Union Budget information, and RBI communications?",
+      "Why specifically around 20 companies?",
+      "How would this help in stock prediction?",
+      "What are company fundamentals?",
+      "What metrics matter while evaluating a company?",
+      "What is the PE ratio?",
+      "If there are two tables with the same schema, how would you merge them?",
+      "Write factorial code, handling edge cases like negative values and invalid datatype inputs.",
+      "Tell me about your family background",
+      "Where are you currently residing?",
+      "Difference between Machine Learning and Deep Learning",
+      "How do you keep yourself updated in this field?",
+      "What do you do apart from academics?",
+      "Are you familiar with Agentic AI tools for code writing/review?",
+      "If a project normally requires 10 days but your professor gives only 5 days, what would you do?",
+      "What is the current global scenario and how is it affecting the tech industry?",
+      "Are you ready to relocate to Chennai?",
+      "How will you manage Chennai’s climate and food?"
+    ],
+    "experience": "The interview process for the AI Engineer Intern role at Yubi consisted of three rounds: Technical Round 1, Technical Round 2, and an HR Round. While no strict eligibility was mentioned, candidates were initially grouped by CGPA. The process heavily emphasized Machine Learning and Deep Learning projects, resume-based technical discussions, understanding the rationale behind technical decisions, and Python & SQL fundamentals.\n\nTechnical Round 1, approximately 20 minutes, was a deep dive into ML/DL projects mentioned on the resume, particularly a RAG-based system and an Algorithmic Trading project. The interviewer continuously drilled deeper into explanations, asking detailed questions about pipeline optimization, chunking strategies, LLM choices (Gemini vs others, local models), scraping automation, and cron jobs. For the Algorithmic Trading project, questions focused on core ML concepts like differences between XGBoost and Gradient Boosting, Bagging and Boosting, L1/L2 Regularization, Bias/Variance, and Random Forest workings. Additionally, questions were asked from DBMS (keys, optimization), OS (memory management), and Python fundamentals (generators, list vs tuple, list operations). Clarity in explanations and handling follow-up questions were crucial.\n\nTechnical Round 2, lasting 10-15 minutes, was more conversational but still technical. It started with a self-introduction, where expressing interest in financial datasets and ML for finance (relevant to Yubi's fintech domain) was well-received. This round delved deeper into the financial ML project (dataset choice, feature engineering, financial ratios, model selection) and the RAG project's data collection strategy (what data was scraped, why specific companies/information, and how it aids stock prediction). Finance-related questions on company fundamentals, metrics, and PE ratio were also posed. A basic SQL question on merging tables with the same schema and a coding question to write factorial code, specifically handling edge cases like negative values and invalid data types, were included.\n\nThe HR Round was conversational, assessing personality, adaptability, and communication skills. Questions covered family background, residency, differences between ML/DL, staying updated in the field, extracurriculars, familiarity with Agentic AI tools, handling project deadlines, global tech scenario impact, and willingness to relocate to Chennai, including managing its climate and food. The round aimed to check confidence, communication, adaptability, and mindset.\n\nKey takeaways highlight that projects are the most important part, with deep discussions on technical decisions, trade-offs, optimization strategies, and real-world applicability. Strong ML fundamentals (Bias vs Variance, Ensemble Learning, Regularization, Random Forest, XGBoost, Feature Engineering) are essential. Furthermore, financial domain knowledge, including concepts like financial ratios, PE ratio, company fundamentals, and macroeconomic indicators, provided a significant advantage, especially for a fintech company like Yubi."
+  },
+  {
+    "company": "Yubi",
+    "role": "AI Engineer Intern",
+    "year": 2024,
+    "rounds": [
+      "Technical Round 1",
+      "Technical Round 2",
+      "HR Round"
+    ],
+    "questions_asked": [
+      "Explain your RAG pipeline end-to-end.",
+      "How did you optimize the pipeline?",
+      "Which chunking strategy did you use?",
+      "What are the other chunking methods available?",
+      "Why did you choose this chunking method?",
+      "How did you ensure important context/data was not lost during chunking?",
+      "Why did you choose Gemini over other LLMs?",
+      "Which other models did you experiment with?",
+      "Why was Gemini performing better for your use case?",
+      "Why didn’t you use Ollama/local models?",
+      "How was your scraping automated?",
+      "How did the cron job/scheduler work?",
+      "Why did you use Windows for automation instead of other options?",
+      "Difference between XGBoost and Gradient Boosting",
+      "Difference between Bagging and Boosting",
+      "Difference between L1 and L2 Regularization",
+      "Explain Bias and Variance",
+      "How does Random Forest work?",
+      "Why use Random Forest over Decision Tree?",
+      "Why is there a need for keys?",
+      "How do keys optimize searching/retrieval of rows?",
+      "Basic database-related conceptual questions",
+      "Explain memory management",
+      "What is a generator?",
+      "Difference between list and tuple",
+      "How to add/remove elements from a list",
+      "Difference between append() and add()",
+      "How to add a list inside another list",
+      "Which dataset did you use and why?",
+      "How did you perform feature engineering?",
+      "Which financial ratios/features were used?",
+      "Why did you choose those ratios?",
+      "Why did you choose that ML model?",
+      "What data did you scrape?",
+      "Why did you scrape earnings calls, quarterly results, Union Budget information, and RBI communications?",
+      "Why specifically around 20 companies?",
+      "How would this help in stock prediction?",
+      "What are company fundamentals?",
+      "What metrics matter while evaluating a company?",
+      "What is the PE ratio?",
+      "If there are two tables with the same schema, how would you merge them?",
+      "Write factorial code, handling edge cases like negative values and invalid data types.",
+      "Tell me about your family background",
+      "Where are you currently residing?",
+      "Difference between Machine Learning and Deep Learning",
+      "How do you keep yourself updated in this field?",
+      "What do you do apart from academics?",
+      "Are you familiar with Agentic AI tools for code writing/review?",
+      "If a project normally requires 10 days but your professor gives only 5 days, what would you do?",
+      "What is the current global scenario and how is it affecting the tech industry?",
+      "Are you ready to relocate to Chennai?",
+      "How will you manage Chennai’s climate and food?"
+    ],
+    "experience": "The interview process for the AI Engineer Intern role at Yubi consisted of three rounds: Technical Round 1, Technical Round 2, and an HR Round. While no strict eligibility was mentioned, initial batches were grouped by CGPA. The process heavily emphasized Machine Learning and Deep Learning projects, resume-based technical discussions, understanding behind technical decisions, and Python & SQL fundamentals.\n\nTechnical Round 1 was a deep dive into ML/DL projects like RAG-based systems and Algorithmic Trading. The interviewer drilled down on every explanation, asking about pipeline optimization, chunking strategies, LLM choices, scraping automation, and ML concepts such as XGBoost vs Gradient Boosting, Bagging vs Boosting, L1/L2 Regularization, Bias/Variance, and Random Forest. Questions also covered DBMS fundamentals (keys, optimization), OS (memory management), and Python basics (generators, list vs tuple, list operations). Clarity and detailed explanations were vital.\n\nTechnical Round 2 was more conversational but still technical, starting with a self-introduction. Discussions went deeper into the financial ML project, covering dataset choices, feature engineering, financial ratios, and model selection. For the RAG project, data collection strategy, specific data scraped (earnings calls, Union Budget), and its relevance to stock prediction were explored, leading to finance-related questions on company fundamentals, metrics, and PE ratio. A basic SQL merge question and a coding challenge (factorial with edge case handling) were also part of this round.\n\nThe HR Round was conversational, assessing personality, adaptability, and communication skills. Questions ranged from personal background and relocation readiness to staying updated in the field, handling project deadlines, and understanding global tech scenarios. Familiarity with Agentic AI tools was also probed.\n\nKey takeaways highlight that projects are the most crucial part, requiring candidates to explain every technical decision, trade-offs, optimization strategies, and real-world applicability. Strong ML fundamentals are essential, covering concepts like Bias vs Variance, Ensemble Learning, and Regularization. For a fintech company like Yubi, having financial domain knowledge, including financial ratios and macroeconomic indicators, proved to be a significant advantage."
+  }
+]
